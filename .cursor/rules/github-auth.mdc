@@ -1,0 +1,25 @@
+---
+description: GitHub CLI auth — use web/email code, never device activation
+alwaysApply: true
+---
+
+# GitHub authentication preference
+
+When GitHub login or `gh` CLI auth is needed:
+
+- **Do NOT** use device activation (`gh auth login` default / `github.com/login/device`).
+- **Use web login** so the user signs in with email and receives an **email verification code**:
+
+```powershell
+gh auth login --web --git-protocol https
+```
+
+- Alternative if web login fails: create a Personal Access Token at https://github.com/settings/tokens and run:
+
+```powershell
+gh auth login --with-token
+```
+
+(Paste the token when prompted.)
+
+After auth, push with `git push -u origin main` or `gh repo create ... --push`.
