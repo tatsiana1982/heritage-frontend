@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "main": ".open-next/worker.js",
+  "name": "heritage-frontend",
+  "compatibility_date": "2024-12-30",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "heritage-frontend"
+    }
+  ],
+  "vars": {
+    "NEXT_PUBLIC_API_URL": "https://heritage-backend.tatsiyarash1982.workers.dev",
+    "NEXT_PUBLIC_PAYPAL_CLIENT_ID": "your_paypal_client_id"
+  }
+}

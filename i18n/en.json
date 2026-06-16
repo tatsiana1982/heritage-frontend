@@ -1,0 +1,171 @@
+{
+  "nav": {
+    "restore": "Restore Photo",
+    "video": "Create Video",
+    "gallery": "Gallery",
+    "pricing": "Pricing",
+    "brand": "HERITAGE"
+  },
+  "landing": {
+    "badge": "Premium AI Heritage Restoration",
+    "hero": {
+      "tagline": "Transform the Past",
+      "sub1": "Bring forgotten memories back to life.",
+      "sub2": "From cracked paintings and faded photos to living portraits.",
+      "sub3": "Your family history deserves to shine.",
+      "ctaPhoto": "Restore Your Photo",
+      "ctaVideo": "Create a Cinematic Memory Video",
+      "badgePhoto": "Photo Restoration",
+      "badgePhotoPrice": "$2",
+      "badgeVideo": "Couple Cinematic Video",
+      "badgeVideoPrice": "$5"
+    },
+    "before": "Before",
+    "after": "After",
+    "aiBadge": "Premium AI Restoration",
+    "process": "Process",
+    "how": {
+      "title": "How It Works",
+      "step1Title": "Upload Your Memory",
+      "step1Desc": "Share your cracked, faded, or damaged photo or painting.",
+      "step2Title": "AI Restoration",
+      "step2Desc": "Our premium AI rebuilds every detail with cinematic precision.",
+      "step3Title": "Download & Share",
+      "step3Desc": "Receive your restored image or video in 8K quality."
+    },
+    "results": "Results",
+    "cinematicVideo": "Cinematic Video",
+    "pricing": {
+      "label": "Pricing",
+      "title": "Simple, honest pricing.",
+      "photoFeatures": ["8K resolution output", "Full color restoration", "Identity preserved", "JPG download"],
+      "videoFeatures": ["8K cinematic video — vertical or horizontal", "Lavender Horizon scene", "Couple identity preserved", "MP4 download"],
+      "getStarted": "Get Started"
+    },
+    "footer": {
+      "brand": "Heritage",
+      "tagline": "Your family history deserves to shine."
+    }
+  },
+  "upload": {
+    "label": "Upload",
+    "title": "Upload Your Memory",
+    "sub": "Transform your cherished moments into living portraits.",
+    "photoLabel": "Upload a Photo to Restore",
+    "photoHint": "Drag & drop or click to select — JPG, PNG, TIFF",
+    "coupleLabel": "Upload Couple Photos for Cinematic Video",
+    "coupleHint": "Upload one photo with both people, or one portrait per person.",
+    "coupleModeTogether": "One photo together",
+    "coupleModeSeparate": "Two separate portraits",
+    "coupleHintTogether": "Upload one photo with both people in the frame.",
+    "coupleHintSeparate": "Upload one portrait of each person — we will combine them for your video.",
+    "couplePerson1": "Person 1",
+    "couplePerson2": "Person 2",
+    "coupleNeedTwo": "Please add a portrait for both people.",
+    "coupleFormatLabel": "Video format",
+    "coupleFormatVertical": "Vertical 9:16",
+    "coupleFormatHorizontal": "Horizontal 16:9",
+    "btnPhoto": "Generate Photo",
+    "btnVideo": "Generate Video (Couple Only)",
+    "examples": "See Example Transformations",
+    "browseFiles": "Browse Files",
+    "before": "Before",
+    "after": "After",
+    "example1": "1920s portrait",
+    "example2": "Antique painting",
+    "uploading": "Uploading…",
+    "uploadError": "Upload failed. Please try again."
+  },
+  "processing": {
+    "title": "Restoring Your Heritage…",
+    "sub": "Rebuilding memories with care.",
+    "step1": "Analyzing original composition",
+    "step2": "Reconstructing fine details",
+    "step3": "Applying cinematic color grading",
+    "step4": "Rendering in 8K quality",
+    "photoLabel": "8K Photo",
+    "videoLabel": "8K Video",
+    "error": "Generation failed. Please contact support."
+  },
+  "result": {
+    "title": "Your Memory, Restored",
+    "sub": "Generated using premium AI restoration.",
+    "download": "Download",
+    "share": "Share",
+    "restoreAnother": "Restore Another Memory",
+    "before": "Before",
+    "after": "After",
+    "output": "Output",
+    "photoOutput": "8K Restored JPG",
+    "videoOutput": "8K Cinematic MP4",
+    "videoCaption": "Lavender Horizon — Cinematic Memory",
+    "linkCopied": "Link Copied!",
+    "metadata": {
+      "resolution": "Resolution",
+      "resolutionValue": "8K Ultra HD",
+      "quality": "Quality",
+      "qualityValue": "Studio / ProRes",
+      "format": "Format",
+      "formatPhoto": "JPG 100%",
+      "formatVideo": "MP4 H.265",
+      "processing": "Processing",
+      "processingValue": "Premium AI"
+    }
+  },
+  "payment": {
+    "checkout": "Checkout",
+    "title": "Complete Your Restoration",
+    "sub": "Secure, encrypted payment via PayPal.",
+    "photoTitle": "Photo Restoration",
+    "videoTitle": "Cinematic Memory Video",
+    "includes": "What's included:",
+    "photoF1": "Ultra-high resolution output (8K)",
+    "photoF2": "Full color restoration",
+    "photoF3": "Identity-preserving AI enhancement",
+    "photoF4": "JPG download",
+    "videoF1": "8K cinematic video — vertical or horizontal",
+    "videoF2": "Lavender Horizon scene",
+    "videoF3": "Identity-preserved couple portrayal",
+    "videoF4": "MP4 download",
+    "btn": "Pay with PayPal",
+    "secure": "100% Secure — SSL encrypted checkout",
+    "processing": "Processing…",
+    "trustSsl": "256-bit SSL",
+    "trustPaypal": "PayPal Protected",
+    "trustDelivery": "Instant delivery",
+    "success": "Payment successful!",
+    "error": "Payment failed. Please try again.",
+    "missingJob": "No upload found. Please upload your photos first."
+  },
+  "gallery": {
+    "portfolio": "Portfolio",
+    "title": "Heritage Transformed",
+    "sub": "Real restorations. Real memories. Real emotion.",
+    "tabPhotos": "Photo Restorations",
+    "tabVideos": "Cinematic Videos",
+    "before": "Before",
+    "after": "After",
+    "caption1": "1920s cracked portrait — grandmother",
+    "caption2": "Faded childhood photograph — 1950s",
+    "caption3": "Antique oil painting — restored",
+    "coupleCaption": "Lavender Horizon — cinematic couple memory",
+    "hoverHint": "Hover to reveal restoration",
+    "cinematicBadge": "8K Cinematic",
+    "cta": "Your memory could be next."
+  },
+  "common": {
+    "aiNote": "Generated using premium AI restoration.",
+    "back": "Back",
+    "next": "Continue",
+    "languages": {
+      "en": "English",
+      "ru": "Русский"
+    }
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "network": "Network error. Check your connection.",
+    "paymentRequired": "Payment required before generation.",
+    "notFound": "Result not found or expired."
+  }
+}
